@@ -1,4 +1,22 @@
-# Шаблон репозитория предмета
+# Quality demo: async и await
+
+Отдельный демонстрационный репозиторий для проверки качества учебного
+пайплайна. В комплекте:
+
+- глубокая лекция по асинхронному чтению файлов;
+- пошаговая практическая работа с фактическим запуском;
+- презентация с заметками докладчика;
+- готовое решение и тесты на C# / .NET 10;
+- скриншоты фактического вывода.
+
+## Быстрый запуск
+
+```bash
+dotnet run --project projects/async-file-processing/src/AsyncFileProcessor -- \
+  projects/async-file-processing/sample-input
+dotnet test AsyncFileProcessing.slnx
+python3 scripts/check_materials.py .
+```
 
 Один предмет или МДК. Markdown и YAML — источник правды; DOCX, PDF, PPTX,
 сайт и LMS — производные форматы. Архитектура пайплайна — в

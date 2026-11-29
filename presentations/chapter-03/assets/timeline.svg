@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#f8fafc"/>
+  <text x="640" y="110" text-anchor="middle" fill="#0f2740" font-size="38" font-family="Inter, sans-serif">Пауза и возобновление async-метода</text>
+  <circle cx="160" cy="360" r="35" fill="#14b8a6"/>
+  <circle cx="640" cy="360" r="35" fill="#f59e0b"/>
+  <circle cx="1120" cy="360" r="35" fill="#14b8a6"/>
+  <path d="M195 360 H605" stroke="#14b8a6" stroke-width="10"/>
+  <path d="M675 360 H1085" stroke="#14b8a6" stroke-width="10" marker-end="url(#arrow)"/>
+  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#14b8a6"/></marker></defs>
+  <text x="160" y="430" text-anchor="middle" fill="#0f2740" font-size="24">Запуск</text>
+  <text x="640" y="430" text-anchor="middle" fill="#0f2740" font-size="24">await</text>
+  <text x="1120" y="430" text-anchor="middle" fill="#0f2740" font-size="24">Продолжение</text>
+</svg>

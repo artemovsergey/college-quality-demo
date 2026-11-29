@@ -1,4 +1,14 @@
 schema: 1
 
 # Источники для материалов. Заполняется по мере написания лекций и практик.
-sources: []
+sources:
+  - key: "dotnet-task"
+    title: "Task asynchronous programming model"
+    organization: "Microsoft Learn"
+    url: "https://learn.microsoft.com/dotnet/csharp/asynchronous-programming/task-asynchronous-programming-model"
+    accessed: "2026-11-29"
+  - key: "dotnet-async"
+    title: "Asynchronous programming scenarios"
+    organization: "Microsoft Learn"
+    url: "https://learn.microsoft.com/dotnet/csharp/asynchronous-programming/async-scenarios"
+    accessed: "2026-11-29"

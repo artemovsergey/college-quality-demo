@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#0b1220"/>
+  <text x="64" y="80" fill="#14b8a6" font-family="Consolas" font-size="28">Фактический прогон: сборка проекта</text>
+  <text x="64" y="150" fill="#e2e8f0" font-family="Consolas" font-size="24">$ dotnet build projects/async-file-processing/src/AsyncFileProcessor</text>
+  <text x="64" y="220" fill="#e2e8f0" font-family="Consolas" font-size="24">  AsyncFileProcessor -> .../AsyncFileProcessor.dll</text>
+  <text x="64" y="290" fill="#5eead4" font-family="Consolas" font-size="24">Build succeeded.</text>
+  <text x="64" y="650" fill="#94a3b8" font-family="Consolas" font-size="18">Фактический вывод dotnet build от 29.11.2026</text>
+</svg>

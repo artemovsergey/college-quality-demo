@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#f8fafc"/>
+  <circle cx="640" cy="200" r="90" fill="#f59e0b"/>
+  <text x="640" y="210" text-anchor="middle" fill="#0b1220" font-size="32" font-family="Inter, sans-serif">Один token</text>
+  <rect x="150" y="430" width="250" height="120" rx="16" fill="#0f2740"/>
+  <rect x="515" y="430" width="250" height="120" rx="16" fill="#0f2740"/>
+  <rect x="880" y="430" width="250" height="120" rx="16" fill="#0f2740"/>
+  <text x="275" y="500" text-anchor="middle" fill="#fff" font-size="28" font-family="Inter, sans-serif">Task 1</text>
+  <text x="640" y="500" text-anchor="middle" fill="#fff" font-size="28" font-family="Inter, sans-serif">Task 2</text>
+  <text x="1005" y="500" text-anchor="middle" fill="#fff" font-size="28" font-family="Inter, sans-serif">Task 3</text>
+</svg>

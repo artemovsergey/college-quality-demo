@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#0b1220"/>
+  <text x="64" y="80" fill="#14b8a6" font-family="Consolas" font-size="28">Фактический прогон приложения</text>
+  <text x="64" y="160" fill="#e2e8f0" font-family="Consolas" font-size="24">$ dotnet run --project projects/async-file-processing/src/AsyncFileProcessor -- projects/async-file-processing/sample-input</text>
+  <text x="64" y="230" fill="#e2e8f0" font-family="Consolas" font-size="24">first.txt: 6 слов</text>
+  <text x="64" y="280" fill="#e2e8f0" font-family="Consolas" font-size="24">second.txt: 6 слов</text>
+  <text x="64" y="330" fill="#e2e8f0" font-family="Consolas" font-size="24">third.txt: 6 слов</text>
+  <text x="64" y="400" fill="#f59e0b" font-family="Consolas" font-size="24">Всего файлов: 3</text>
+  <text x="64" y="450" fill="#f59e0b" font-family="Consolas" font-size="24">Всего слов: 18</text>
+  <text x="64" y="650" fill="#94a3b8" font-family="Consolas" font-size="18">Фактический вывод от 29.11.2026</text>
+</svg>

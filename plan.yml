@@ -18,38 +18,49 @@
 schema: 1
 
 course:
-  code: "МДК 00.00"
-  title: "Название предмета"
+  code: "МДК 01.04"
+  title: "Разработка программных модулей"
   specialty: "09.02.07"
   group: "ГРУППА"
   year: "2026/2027"
   teacher: "Фамилия И.О."
 
 hours:
-  total: 0
-  theory: 0
-  practice: 0
+  total: 4
+  theory: 2
+  practice: 2
   course_design: 0
   selfstudy: 0
 
 outcomes:
   - code: "ПК 1.1"
-    text: "Формулировка результата обучения"
+    text: "Разрабатывать и тестировать программные модули"
+  - code: "ОК 02"
+    text: "Использовать современные средства и методы разработки"
 
-sections: []
-# Пример раздела:
-# sections:
-#   - number: 1
-#     title: "Основы"
-#     goal: "Что студент умеет после раздела"
-#     lessons:
-#       - id: "1-l1"
-#         kind: lecture
-#         number: 1
-#         title: "Введение"
-#         hours: 2
-#         prerequisites: []
-#         outcomes: ["ПК 1.1"]
-#         sources: ["mdn"]
-#         file: "course/chapter-01/lecture-01.md"
-#         planned: false
+sections:
+  - number: 3
+    title: "Многопоточность и асинхронность"
+    goal: "Студент создаёт асинхронную обработку файлов и проверяет её тестами"
+    lessons:
+      - id: "3-l12"
+        kind: lecture
+        number: 12
+        title: "Async и await: асинхронная обработка файлов"
+        hours: 2
+        prerequisites: []
+        outcomes: ["ПК 1.1", "ОК 02"]
+        sources: ["dotnet-task", "dotnet-async"]
+        file: "course/chapter-03/lecture-12.md"
+        presentation: "presentations/chapter-03/presentation-12.md"
+        planned: false
+      - id: "3-p11"
+        kind: practice
+        number: 11
+        title: "Параллельное чтение текстовых файлов"
+        hours: 2
+        prerequisites: ["3-l12"]
+        outcomes: ["ПК 1.1", "ОК 02"]
+        sources: ["dotnet-task", "dotnet-async"]
+        file: "course/chapter-03/practice-11.md"
+        planned: false

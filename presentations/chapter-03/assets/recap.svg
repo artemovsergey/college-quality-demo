@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#f8fafc"/>
+  <rect x="60" y="220" width="340" height="250" rx="18" fill="#0f2740"/>
+  <rect x="470" y="220" width="340" height="250" rx="18" fill="#14b8a6"/>
+  <rect x="880" y="220" width="340" height="250" rx="18" fill="#f59e0b"/>
+  <text x="230" y="330" text-anchor="middle" fill="#fff" font-size="32" font-family="Inter, sans-serif">await</text>
+  <text x="640" y="330" text-anchor="middle" fill="#0b1220" font-size="32" font-family="Inter, sans-serif">WhenAll</text>
+  <text x="1050" y="330" text-anchor="middle" fill="#0b1220" font-size="32" font-family="Inter, sans-serif">CancellationToken</text>
+</svg>
